@@ -1,0 +1,8 @@
+# Tested on CPython 3.13.15. ReportLab is used only by make_card.py.
+numpy==2.5.5
+scipy==1.18.1
+pandas==2.3.3
+scikit-learn==1.9.1
+xgboost==3.4.1
+threadpoolctl==3.8.0
+reportlab==4.4.9
