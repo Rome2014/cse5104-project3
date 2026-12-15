@@ -62,3 +62,8 @@ The Part C takeaways describe post-hoc slices of the saved test predictions. Eac
 | `output/pdf/experiment_card.pdf` | One-page Part C submission |
 
 `verify_results.py` uses the standard library to independently match test rows to the source, check chronological fold sizes and selections, recompute test and subgroup metrics, and check the ranked cases.
+
+
+## AI Disclosure
+
+We used OpenAI Codex to assist with project file organization, code implementation, debugging, and documentation. We reviewed the generated code, ran the experiments, and verified the results ourselves.
